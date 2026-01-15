@@ -1,0 +1,13 @@
+why ???
+(1). Embedding drift ---> same intent , different vectors 
+(2). Faiss always nearest neighbour data ---> sometime wrong context 
+(3). Confidence of LLM's context not checked ---> that's why it will return the response from memory 
+(4). No grounding , no validation ---> hallucination allowed 
+
+
+Solution ::: 
+(1). Query Normalizer 
+(2). Vector db + Top-K 
+(3). Context-Aware Generation 
+(4). Answer validation 
+(5). Final Response 
